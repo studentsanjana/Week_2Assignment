@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # widgets
+=======
+# week2_asignment
+>>>>>>> e3568c5164a1881bb1cd543a1be9c580aea056bc
 
 A new Flutter project.
 

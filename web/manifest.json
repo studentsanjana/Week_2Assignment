@@ -1,6 +1,11 @@
 {
+<<<<<<< HEAD
     "name": "widgets",
     "short_name": "widgets",
+=======
+    "name": "week2_asignment",
+    "short_name": "week2_asignment",
+>>>>>>> e3568c5164a1881bb1cd543a1be9c580aea056bc
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
